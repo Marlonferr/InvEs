@@ -1,0 +1,33 @@
+/*table formating*/
+.table1{
+    border: 50%;
+     padding: 8px;
+      border-collapse: collapse;
+        background-color: rgb(212, 219, 216);
+}
+table tr td{
+    gap: 100%;
+  width: 100px;
+
+padding: 8px;
+text-align: left;
+}
+tr:nth-child(even) {
+  background-color: #c1bfbf;
+}
+table tr td:hover(even){
+  color: blue;
+}
+table, th, td {
+  border: 0.5px solid rgb(101, 101, 101);
+  
+}
+#buton_v{
+margin-top: 50px;
+float: left;
+margin-right: 1000px;
+
+}
+table{
+   float: left;
+}

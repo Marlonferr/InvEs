@@ -1,13 +1,12 @@
-   const campo = document.getElementById("campo-pesquisa");
-    const botao = document.getElementById("botao-pesquisar");
+const botao = document.querySelector("#botao");
 
-    botao.addEventListener("click", function () {
-      const ser = campo.value;
-      const textoPagina = document.body.innerText;
+botao.addEventListener("click", function () {
+  const email = document.getElementById("fname").value;
+  const senha = document.getElementById("senha").value;
 
-      if (textoPagina.toLowerCase().includes(ser.toLowerCase())) {
-        alert("Encontrei: " + ser);
-      } else {
-        alert("Não encontrei: " + ser);
-      }
-    });
+  if (email === "marlon_smot@outlook.com" && senha === "12345++") {
+    window.location.href = "login/login.html";
+  } else {
+    alert("Um dos dados estão incorretos");
+  }
+});
