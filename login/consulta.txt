@@ -1,0 +1,50 @@
+// ===== PASSO 1: ENCONTRAR O BOTÃO =====
+// document = a página HTML inteira
+// querySelector("#buton_v") = "procure o elemento com id buton_v"
+// const = cria uma variável que não vai mudar de valor
+// Agora a variável "botao" representa o botão da página.
+const botao = document.querySelector("#buton_v");
+
+
+// ===== PASSO 2: FICAR "ESCUTANDO" O CLIQUE =====
+// addEventListener = "adicionar um ouvinte de evento"
+// "click" = o evento que queremos escutar
+// function () { ... } = o que fazer quando o evento acontecer
+botao.addEventListener("click", function () {
+
+  // ===== PASSO 3: LER O QUE FOI DIGITADO =====
+  // getElementById("en1") = acha o campo de nome pelo id
+  // .value = pega o texto digitado dentro do campo
+  // .trim() = remove espaços do começo e do fim do texto
+  const nome = document.getElementById("en1").value.trim();
+  const email = document.getElementById("en2").value.trim();
+  const id = document.getElementById("en3").value.trim();
+
+
+  // ===== PASSO 4: VALIDAR (CONFERIR SE ESTÁ TUDO PREENCHIDO) =====
+  // !== significa "diferente de"
+  // "" significa texto vazio
+  // && significa "E": as três condições precisam ser verdadeiras
+  if (nome !== "" && email !== "" && id !== "") {
+
+    // ===== PASSO 5: ADICIONAR UMA LINHA NA TABELA =====
+    // Acha o <tbody> da tabela pelo id "table2"
+    // insertAdjacentHTML = "insira este HTML ao lado de algo"
+    // "beforeend" = no final, dentro do tbody (depois das linhas que já existem)
+    // As crases ` ` permitem escrever o HTML em várias linhas
+    // ${nome} é trocado pelo valor da variável nome (e o mesmo para os outros)
+    document.getElementById("table2").insertAdjacentHTML("beforeend", `
+      <tr>
+        <td>${nome}</td>
+        <td>${email}</td>
+        <td>${id}</td>
+      </tr>
+    `);
+
+  } else {
+    // ===== SE ALGUM CAMPO ESTIVER VAZIO =====
+    // alert = abre uma caixinha de aviso na tela
+    alert("dados invalidos");
+  }
+
+}); // fim da função e fim do addEventListener
