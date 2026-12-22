@@ -1,2 +1,2 @@
-# Brazilnews
-Site de noticias, um site de noticias, onde as pessoas podem investir em previsões de noticias e ganhar caso se conclua elas ganham valorização. um treino e teste de site.
+
+A news website where people can invest in news predictions and earn returns as those predictions increase in value if they come true. This is a practice and testing project that I am creating to learn front-end development.
